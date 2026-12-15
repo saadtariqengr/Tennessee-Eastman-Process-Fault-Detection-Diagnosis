@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1,macro_f1,false_positive_rate,false_negative_rate,tn,fp,fn,tp,roc_auc,avg_precision,threshold_quantile,fault_free_test_sample_alarm_rate,fault_free_test_run_alarm_rate
+PCA T2/SPE (32 PCs),0.74375,0.99236,0.66687,0.79769,0.72413,0.01604,0.33313,50379,821,53300,106700,0.87463,0.96229,0.99000,0.01964,0.40000
+Isolation Forest,0.57050,0.99469,0.43539,0.60567,0.56706,0.00727,0.56461,50828,372,90338,69662,0.85076,0.95145,0.99000,0.01177,0.50000

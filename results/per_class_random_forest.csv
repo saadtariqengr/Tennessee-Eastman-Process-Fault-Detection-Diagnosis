@@ -1,0 +1,22 @@
+class,precision,recall,f1,support,description
+0,0.57767,0.80160,0.67146,51200,Normal operation
+1,0.98971,0.98625,0.98798,8000,"A/C feed ratio, B composition constant (step)"
+2,0.99810,0.98600,0.99201,8000,"B composition, A/C ratio constant (step)"
+3,0.09730,0.09250,0.09484,8000,D feed temperature (step)
+4,0.91775,0.98750,0.95135,8000,Reactor cooling water inlet temperature (step)
+5,0.63245,0.65538,0.64371,8000,Condenser cooling water inlet temperature (step)
+6,1.00000,0.99962,0.99981,8000,A feed loss (step)
+7,1.00000,1.00000,1.00000,8000,"C header pressure loss, reduced availability (step)"
+8,0.95920,0.89925,0.92826,8000,"A, B, C feed composition (random variation)"
+9,0.10840,0.01613,0.02807,8000,D feed temperature (random variation)
+10,0.54775,0.62375,0.58328,8000,C feed temperature (random variation)
+11,0.86136,0.73237,0.79165,8000,Reactor cooling water inlet temperature (random variation)
+12,0.87497,0.90275,0.88864,8000,Condenser cooling water inlet temperature (random variation)
+13,0.97539,0.80750,0.88354,8000,Reaction kinetics (slow drift)
+14,0.99014,0.95362,0.97154,8000,Reactor cooling water valve (sticking)
+15,0.09845,0.04525,0.06200,8000,Condenser cooling water valve (sticking)
+16,0.85249,0.42550,0.56766,8000,Unknown
+17,0.92953,0.90525,0.91723,8000,Unknown
+18,0.89396,0.90838,0.90111,8000,Unknown
+19,0.71765,0.60113,0.65424,8000,Unknown
+20,0.76487,0.60262,0.67412,8000,Unknown

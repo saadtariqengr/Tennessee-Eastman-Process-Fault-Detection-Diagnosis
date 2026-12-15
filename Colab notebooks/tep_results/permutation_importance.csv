@@ -1,0 +1,53 @@
+feature,importance_mean,importance_std,description
+xmv_10,0.11417,0.00128,Reactor cooling water flow
+xmeas_21,0.08807,0.00068,Reactor cooling water outlet temperature
+xmv_4,0.07427,0.00170,A and C feed flow valve
+xmeas_9,0.05663,0.00140,Reactor temperature
+xmv_5,0.04737,0.00080,Compressor recycle valve
+xmeas_1,0.04694,0.00123,A feed (stream 1)
+xmv_3,0.04665,0.00121,A feed flow valve
+xmeas_22,0.04149,0.00082,Separator cooling water outlet temperature
+xmeas_18,0.03743,0.00052,Stripper temperature
+xmeas_19,0.03402,0.00165,Stripper steam flow
+xmv_9,0.03046,0.00103,Stripper steam valve
+xmv_11,0.02994,0.00062,Condenser cooling water flow
+xmeas_11,0.02839,0.00026,Product separator temperature
+xmeas_13,0.02649,0.00006,Product separator pressure
+xmeas_16,0.02629,0.00070,Stripper pressure
+xmeas_5,0.02131,0.00043,Recycle flow (stream 8)
+xmeas_10,0.01720,0.00057,Purge rate (stream 9)
+xmeas_7,0.01717,0.00014,Reactor pressure
+xmv_6,0.01186,0.00082,Purge valve
+xmeas_30,0.00744,0.00028,"Purge gas analysis, component B"
+xmeas_17,0.00347,0.00042,Stripper underflow (stream 11)
+xmeas_28,0.00267,0.00031,"Reactor feed analysis, component F"
+xmeas_20,0.00124,0.00062,Compressor work
+xmeas_31,0.00112,0.00072,"Purge gas analysis, component C"
+xmeas_4,0.00106,0.00102,A and C feed (stream 4)
+xmeas_36,0.00104,0.00008,"Purge gas analysis, component H"
+xmeas_34,0.00099,0.00058,"Purge gas analysis, component F"
+xmeas_25,0.00070,0.00021,"Reactor feed analysis, component C"
+xmeas_24,0.00069,0.00009,"Reactor feed analysis, component B"
+xmeas_41,0.00066,0.00020,"Product analysis, component H"
+xmeas_38,0.00062,0.00022,"Product analysis, component E"
+xmeas_33,0.00061,0.00002,"Purge gas analysis, component E"
+xmv_1,0.00060,0.00028,D feed flow valve
+xmeas_27,0.00056,0.00007,"Reactor feed analysis, component E"
+xmeas_8,0.00047,0.00020,Reactor level
+xmeas_2,0.00033,0.00009,D feed (stream 2)
+xmeas_40,0.00031,0.00013,"Product analysis, component G"
+xmeas_35,0.00030,0.00098,"Purge gas analysis, component G"
+xmeas_26,0.00014,0.00020,"Reactor feed analysis, component D"
+xmeas_3,0.00013,0.00009,E feed (stream 3)
+xmeas_15,0.00007,0.00009,Stripper level
+xmv_7,0.00001,0.00007,Separator pot liquid flow valve
+xmv_8,-0.00001,0.00006,Stripper liquid product flow valve
+xmeas_37,-0.00002,0.00018,"Product analysis, component D"
+xmeas_23,-0.00003,0.00038,"Reactor feed analysis, component A"
+xmeas_12,-0.00004,0.00011,Product separator level
+xmeas_6,-0.00014,0.00022,Reactor feed rate (stream 6)
+xmeas_39,-0.00024,0.00033,"Product analysis, component F"
+xmeas_14,-0.00033,0.00012,Product separator underflow (stream 10)
+xmeas_32,-0.00044,0.00009,"Purge gas analysis, component D"
+xmeas_29,-0.00070,0.00052,"Purge gas analysis, component A"
+xmv_2,-0.00095,0.00007,E feed flow valve

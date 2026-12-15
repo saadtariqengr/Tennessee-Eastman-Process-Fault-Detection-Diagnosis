@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,fit_seconds
+Baseline (majority),0.24242,0.01154,0.04762,0.01858,0.09460,0.00000
+Logistic Regression,0.40888,0.45095,0.49403,0.45997,0.39280,49.50000
+Random Forest,0.72958,0.75177,0.71106,0.72345,0.71282,33.90000

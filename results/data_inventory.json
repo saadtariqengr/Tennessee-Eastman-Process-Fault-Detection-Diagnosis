@@ -1,0 +1,99 @@
+{
+  "ff_train": {
+    "file": "TEP_FaultFree_Training.RData",
+    "rows": 250000,
+    "columns": 55,
+    "fault_numbers": [
+      0
+    ],
+    "runs_per_fault_min": 500,
+    "runs_per_fault_max": 500,
+    "samples_per_run_min": 500,
+    "samples_per_run_max": 500,
+    "missing_values": 0,
+    "approx_memory_gb_float64": 0.11
+  },
+  "faulty_train": {
+    "file": "TEP_Faulty_Training.RData",
+    "rows": 5000000,
+    "columns": 55,
+    "fault_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "runs_per_fault_min": 500,
+    "runs_per_fault_max": 500,
+    "samples_per_run_min": 500,
+    "samples_per_run_max": 500,
+    "missing_values": 0,
+    "approx_memory_gb_float64": 2.2
+  },
+  "ff_test": {
+    "file": "TEP_FaultFree_Testing.RData",
+    "rows": 480000,
+    "columns": 55,
+    "fault_numbers": [
+      0
+    ],
+    "runs_per_fault_min": 500,
+    "runs_per_fault_max": 500,
+    "samples_per_run_min": 960,
+    "samples_per_run_max": 960,
+    "missing_values": 0,
+    "approx_memory_gb_float64": 0.21
+  },
+  "faulty_test": {
+    "file": "TEP_Faulty_Testing.RData",
+    "rows": 9600000,
+    "columns": 55,
+    "fault_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "runs_per_fault_min": 500,
+    "runs_per_fault_max": 500,
+    "samples_per_run_min": 960,
+    "samples_per_run_max": 960,
+    "missing_values": 0,
+    "approx_memory_gb_float64": 4.22
+  },
+  "_checks": {
+    "differences_from_documentation": []
+  }
+}

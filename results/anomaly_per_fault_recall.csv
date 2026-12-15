@@ -1,0 +1,41 @@
+label,recall,model
+1,0.99775,PCA T2/SPE (32 PCs)
+2,0.98675,PCA T2/SPE (32 PCs)
+3,0.02225,PCA T2/SPE (32 PCs)
+4,0.99987,PCA T2/SPE (32 PCs)
+5,0.25675,PCA T2/SPE (32 PCs)
+6,1.00000,PCA T2/SPE (32 PCs)
+7,1.00000,PCA T2/SPE (32 PCs)
+8,0.97362,PCA T2/SPE (32 PCs)
+9,0.02275,PCA T2/SPE (32 PCs)
+10,0.44000,PCA T2/SPE (32 PCs)
+11,0.77538,PCA T2/SPE (32 PCs)
+12,0.98650,PCA T2/SPE (32 PCs)
+13,0.95050,PCA T2/SPE (32 PCs)
+14,0.99987,PCA T2/SPE (32 PCs)
+15,0.01887,PCA T2/SPE (32 PCs)
+16,0.28137,PCA T2/SPE (32 PCs)
+17,0.92888,PCA T2/SPE (32 PCs)
+18,0.94400,PCA T2/SPE (32 PCs)
+19,0.18900,PCA T2/SPE (32 PCs)
+20,0.56337,PCA T2/SPE (32 PCs)
+1,0.99400,Isolation Forest
+2,0.98188,Isolation Forest
+3,0.01063,Isolation Forest
+4,0.05588,Isolation Forest
+5,0.21900,Isolation Forest
+6,0.99587,Isolation Forest
+7,0.40800,Isolation Forest
+8,0.97100,Isolation Forest
+9,0.01600,Isolation Forest
+10,0.24825,Isolation Forest
+11,0.07500,Isolation Forest
+12,0.97937,Isolation Forest
+13,0.94050,Isolation Forest
+14,0.27350,Isolation Forest
+15,0.01537,Isolation Forest
+16,0.05950,Isolation Forest
+17,0.25700,Isolation Forest
+18,0.93000,Isolation Forest
+19,0.03062,Isolation Forest
+20,0.24638,Isolation Forest
